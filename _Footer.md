@@ -1,1 +1,1 @@
-www.pfadfinden.de
+http://cd.bdp.de
