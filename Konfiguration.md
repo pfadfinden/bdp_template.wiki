@@ -2,7 +2,8 @@
 Wähle im Menü Web-->Template aus und bearbeite den Template Datensatz der Anfangsseite der Webseite (root-Template). Solltest du noch kein Template angelegt haben, erstelle einen neuen Template Datensatz.
 ![template_uebersicht](https://cloud.githubusercontent.com/assets/13420422/16871746/eff9dcd8-4a88-11e6-87d4-e627dac90f10.PNG)
 
-Im Reiter Enthält solltest du im Abschnitt Statische Templates einschließen die Objekte _Content Elements(fluid_styled_content)_, _Content Elements CSS(fluid_styled_content)_, _News(news)_, _Gridelements(gridelements)_, _Classic CSS-based template(cal)_, _Addresses(tt_address)_ und _BdP Website Template(bdp_template)_ in dieser Reihenfolge aktivieren. Speichere anschließend die Änderung am Template Datensatz. ![template_1](https://cloud.githubusercontent.com/assets/13420422/16869558/af6244ae-4a7d-11e6-8b88-e87f92f25ac1.PNG)
+Im Reiter Enthält solltest du im Abschnitt Statische Templates einschließen die Objekte _Content Elements(fluid_styled_content)_, _Content Elements CSS(fluid_styled_content)_, _News(news)_, _Gridelements(gridelements)_, _Classic CSS-based template(cal)_, _Addresses(tt_address)_ und _BdP Website Template(bdp_template)_ in dieser Reihenfolge aktivieren. Speichere anschließend die Änderung am Template Datensatz. 
+![template_1](https://cloud.githubusercontent.com/assets/13420422/16869558/af6244ae-4a7d-11e6-8b88-e87f92f25ac1.PNG)
 
 Für alle weiteren Anpassungen wechsel nun in den TypoScript-Object-Browser. 
 ![template_analyser_uebersicht](https://cloud.githubusercontent.com/assets/13420422/16872317/6cc9d8e6-4a8c-11e6-8936-65c2397870c0.PNG)
