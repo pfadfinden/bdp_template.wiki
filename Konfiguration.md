@@ -1,9 +1,19 @@
+# Template
+Wähle im Menü Web-->Template aus und bearbeite den Template Datensatz der Anfangsseite der Webseite (root-Template). Solltest du noch kein Template angelegt haben, erstelle einen neuen Template Datensatz.
+![template_uebersicht](https://cloud.githubusercontent.com/assets/13420422/16871746/eff9dcd8-4a88-11e6-87d4-e627dac90f10.PNG)
 
-*     Wähle im Menü Web/Liste aus und bearbeite den Template Datensatz der Anfangsseite der Webseite (root-Template). Solltest du noch kein Template angelegt haben, erstelle einen neuen Template Datensatz.
-*     Im Reiter Enthält solltest du im Abschnitt Statische Templates einschließen die Objekte css_styled_content, news, gridelements und BdP Template in dieser Reihenfolge aktivieren. Speichere anschließend die Änderung am Template Datensatz.
-*     Wechsel nun in das Menü Web/Template. Wähle in der Ansicht Template-Werkzeug die Kategorie BdP Template aus. Es werden dir alle Konfigurationen angezeigt, die du am Template vornehmen kannst. Nach Änderungen klicke auf das Speicher-Symbol (Diskette) am oberen Bildschirmrand. Bei der ersten Installation ist es sinnvoll den kompletten Inhalt von bdp_template/Configuration/TypoScript/Constants/base.ts in die Konstanten zu kopieren und anzupassen.
-*     Wechsele noch in das Menü Web/Seite und editiere die Anfangsseite(Weltkugel). Im Reiter Ressourcen findest du das Feld Seiten-TSconfig (PageTS). Kopiere dort den Inhalt von bdp_template/Configuration/PageTS/page.ts herein und speichere die Seite.
-*     Nach Änderungen am Template ist es sinnvoll, zwischengespeicherte Versionen der Webseite zu löschen. Klicke hierfür auf das Blitz-Symbol rechts oben und wähle Frontend-Caches leeren und Allgemeinen Case leeren.
+Im Reiter Enthält solltest du im Abschnitt Statische Templates einschließen die Objekte _Content Elements(fluid_styled_content)_, _Content Elements CSS(fluid_styled_content)_, _News(news)_, _Gridelements(gridelements)_, _Classic CSS-based template(cal)_, _Addresses(tt_address)_ und _BdP Website Template(bdp_template)_ in dieser Reihenfolge aktivieren. Speichere anschließend die Änderung am Template Datensatz.
+![template_1](https://cloud.githubusercontent.com/assets/13420422/16869558/af6244ae-4a7d-11e6-8b88-e87f92f25ac1.PNG)
+
+Für alle weiteren Anpassungen wechsel nun in den TypoScript-Object-Browser. 
+![template_analyser_uebersicht](https://cloud.githubusercontent.com/assets/13420422/16872317/6cc9d8e6-4a8c-11e6-8936-65c2397870c0.PNG)
+
+Alle wichtigen Einstellungen sind nun unter  [plugin]-->[tx_bdptemplate] zu finden. Dort kannst du diese direkt editieren. Nach Änderungen am Template ist es sinnvoll, zwischengespeicherte Versionen der Webseite zu löschen. Klicke hierfür auf das Blitz-Symbol rechts oben und wähle Frontend-Caches leeren und Allgemeinen Case leeren.
+![template_analyser_edit](https://cloud.githubusercontent.com/assets/13420422/16872298/4bdb2d9c-4a8c-11e6-9205-a193deb015c9.PNG)
+
+Wechsele noch in das Menü Web/Seite und editiere die Seiteneigenschaften der Anfangsseite(Weltkugel). Im Reiter Ressourcen findest du das Feld _Seiten-TSconfig einbinden (aus Erweiterungen)_. Wähle dort das Object _BdP Root PageTS(bdp_template)_ aus und speichere die Seite. 
+![template_pagets](https://cloud.githubusercontent.com/assets/13420422/16872539/a862171e-4a8d-11e6-9dac-5633b332ec04.PNG)
+
 
 # Backend
 
