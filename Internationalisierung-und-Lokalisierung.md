@@ -1,4 +1,3 @@
-# Internationalisierung und Lokalisierung
 ## Default Sprache im Backend setzen
 Dem PageTS der Root-Seite folgenden Code hinzufügen 
 ```
