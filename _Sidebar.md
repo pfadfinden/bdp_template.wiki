@@ -7,5 +7,5 @@
  * [Erweiterung News](Erweiterung-news)
  * [Erweiterung tt-address](Erweiterung-tt-address)
  * [Erweiterung Calendar](Erweiterung-cal)
- * [Mehrere Sprachen](internationalization-and-localization)
+ * [Internationalisierung und Lokalisierung](Internationalisierung-und-Lokalisierung)
 * [Fragen & Antworten](Fragen-&-Antworten)
