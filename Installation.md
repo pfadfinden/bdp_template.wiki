@@ -95,6 +95,8 @@ Erstelle ein eigenes Composer Project für die neue Website. Ein Beispiel findes
 ```
 
 ## Update
-Folge den Anweisungen 2. - 5. der Installation, allerdings muss beim upload der Erweiterung die Option _Überschreiben_ ausgewählt werden.
 
-![update](https://cloud.githubusercontent.com/assets/13420422/17269783/65ff0c12-5652-11e6-8795-b33892fc2c67.PNG)
+Update die Extension normal über den composer:
+```
+composer update pfadfinden/bdp_template --with-all-dependencies
+```
