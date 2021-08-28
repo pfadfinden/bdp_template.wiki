@@ -1,6 +1,5 @@
 * [Home](home)
 * [Installation](Installation)
- * [Home](home)
 * [Konfiguration](Konfiguration)
  * [Backend](Konfiguration-backend)
 * [Fragen & Antworten](Fragen-&-Antworten)
