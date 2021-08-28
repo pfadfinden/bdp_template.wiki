@@ -3,5 +3,4 @@
  * [Home](home)
 * [Konfiguration](Konfiguration)
  * [Backend](Konfiguration-backend)
- * [Internationalisierung und Lokalisierung](Internationalisierung-und-Lokalisierung)
 * [Fragen & Antworten](Fragen-&-Antworten)
