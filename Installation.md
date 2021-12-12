@@ -28,14 +28,12 @@ Erstelle ein eigenes Composer Project für die neue Website. Ein Beispiel findes
   ],
   "require": {
     "php": "^7.4",
-    "b13/container": "^1.3",
     "friendsoftypo3/tt-address": "^5.2",
-    "georgringer/news": "^8.5",
+    "georgringer/news": "^9.1",
     "helhum/dotenv-connector": "^3.0",
     "helhum/typo3-console": "^6.0.0",
     "helhum/typo3-secure-web": "^0.3.1",
-    "pfadfinden/bdp_template": "^4.0.0",
-    "ssch/typo3-encore": "^3.0",
+    "pfadfinden/bdp_template": "^4.2.0",
     "typo3-console/composer-auto-commands": "^0.4.2",
     "typo3/cms-about": "^10.4",
     "typo3/cms-adminpanel": "^10.4",
@@ -67,8 +65,7 @@ Erstelle ein eigenes Composer Project für die neue Website. Ein Beispiel findes
     "typo3/cms-setup": "^10.4",
     "typo3/cms-sys-note": "^10.4",
     "typo3/cms-tstemplate": "^10.4",
-    "typo3/cms-viewpage": "^10.4",
-    "zeroseven/z7-semantilizer": "^2.1"
+    "typo3/cms-viewpage": "^10.4"
   },
   "scripts": {
     "typo3-cms-scripts": [
