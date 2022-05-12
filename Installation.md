@@ -97,3 +97,8 @@ Update die Extension normal über den composer:
 ```
 composer update pfadfinden/bdp_template --with-all-dependencies
 ```
+
+Update den TYPO3 core:
+```
+composer update typo/cms-* --with-all-dependencies
+```
