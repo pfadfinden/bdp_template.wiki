@@ -13,11 +13,16 @@ Erstelle ein eigenes Composer Project für die neue Website. Ein Beispiel findes
   "description": "Beispiel composer.json für eine BdP TYPO3 Website",
   "type": "project",
   "license": "GPL-2.0-or-later",
-  "config": {
+   "config": {
     "platform": {
-      "php": "7.4"
+      "php": "7.4.1"
     },
-    "sort-packages": true
+    "sort-packages": true,
+    "allow-plugins": {
+      "typo3/cms-composer-installers": true,
+      "typo3/class-alias-loader": true,
+      "helhum/dotenv-connector": true
+    }
   },
   "minimum-stability": "stable",
   "repositories": [
@@ -27,14 +32,16 @@ Erstelle ein eigenes Composer Project für die neue Website. Ein Beispiel findes
     }
   ],
   "require": {
-    "php": "^7.4",
-    "friendsoftypo3/tt-address": "^5.2",
-    "georgringer/news": "^9.1",
+    "php": ">=7.4.1"
+    "friendsoftypo3/tt-address": "^5.3",
+    "georgringer/news": "^9.4",
+    "georgringer/numbered-pagination": "^1.0",
     "helhum/dotenv-connector": "^3.0",
-    "helhum/typo3-console": "^6.0.0",
-    "helhum/typo3-secure-web": "^0.3.1",
-    "pfadfinden/bdp_template": "^4.2.0",
-    "typo3-console/composer-auto-commands": "^0.4.2",
+    "helhum/typo3-console": "^6.5",
+    "helhum/typo3-secure-web": "^0.3.2",
+    "lochmueller/staticfilecache": "^12.4",
+    "pfadfinden/bdp_template": "^4.3.1",
+    "typo3-console/composer-auto-commands": "^0.4.3",
     "typo3/cms-about": "^10.4",
     "typo3/cms-adminpanel": "^10.4",
     "typo3/cms-backend": "^10.4",
@@ -75,8 +82,14 @@ Erstelle ein eigenes Composer Project für die neue Website. Ein Beispiel findes
     "post-autoload-dump": [
       "@typo3-cms-scripts"
     ],
+    "post-update-cmd": [
+      "@staticfilecache"
+    ],
     "dbupdate": [
       "typo3cms database:updateschema \"*\""
+    ],
+    "staticfilecache": [
+      "ln -sf ../../private/typo3temp/tx_staticfilecache public/typo3temp/tx_staticfilecache"
     ]
   },
   "require-dev": {
