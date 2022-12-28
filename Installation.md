@@ -1,10 +1,11 @@
 **Wichtiger Hinweis:**
 
+Die Versionen 5.x.x sind für die TYPO3 11.5.x. LTS Versionen geeignet.
 Die Versionen 4.x.x sind für die TYPO3 10.4.x. LTS Versionen geeignet.
 
 Ab Version 4 wird nur noch die Installation über den [Composer](https://getcomposer.org/) standardmäßig unterstützt. Grundlegende Informationen über die TYPO3 Installation im Composer Mode findet sich im [Installation and Upgrade Guide](https://docs.typo3.org/m/typo3/guide-installation/master/en-us/QuickInstall/Composer/Index.html).
 
-## TYPO3 10.4 LTS
+## TYPO3 11.5 LTS
 Erstelle ein eigenes Composer Project für die neue Website. Ein Beispiel findest du hier:
 
 ```
@@ -32,55 +33,57 @@ Erstelle ein eigenes Composer Project für die neue Website. Ein Beispiel findes
     }
   ],
   "require": {
-    "php": ">=7.4.1"
-    "friendsoftypo3/tt-address": "^5.3",
-    "georgringer/news": "^9.4",
+    "php": ">=7.4.1",
+    "friendsoftypo3/tt-address": "^7.0",
+    "georgringer/news": "^10.0",
     "georgringer/numbered-pagination": "^1.0",
     "helhum/dotenv-connector": "^3.0",
-    "helhum/typo3-console": "^6.5",
+    "helhum/typo3-console": "^7.1",
     "helhum/typo3-secure-web": "^0.3.2",
     "lochmueller/staticfilecache": "^12.4",
-    "pfadfinden/bdp_template": "^4.3.1",
-    "typo3-console/composer-auto-commands": "^0.4.3",
-    "typo3/cms-about": "^10.4",
-    "typo3/cms-adminpanel": "^10.4",
-    "typo3/cms-backend": "^10.4",
-    "typo3/cms-belog": "^10.4",
-    "typo3/cms-beuser": "^10.4",
-    "typo3/cms-core": "^10.4",
-    "typo3/cms-dashboard": "^10.4",
-    "typo3/cms-extbase": "^10.4",
-    "typo3/cms-extensionmanager": "^10.4",
-    "typo3/cms-filelist": "^10.4",
-    "typo3/cms-filemetadata": "^10.4",
-    "typo3/cms-fluid": "^10.4",
-    "typo3/cms-fluid-styled-content": "^10.4",
-    "typo3/cms-form": "^10.4",
-    "typo3/cms-frontend": "^10.4",
-    "typo3/cms-impexp": "^10.4",
-    "typo3/cms-info": "^10.4",
-    "typo3/cms-install": "^10.4",
-    "typo3/cms-lowlevel": "^10.4",
-    "typo3/cms-opendocs": "^10.4",
-    "typo3/cms-recordlist": "^10.4",
-    "typo3/cms-recycler": "^10.4",
-    "typo3/cms-redirects": "^10.4",
-    "typo3/cms-reports": "^10.4",
-    "typo3/cms-rte-ckeditor": "^10.4",
-    "typo3/cms-scheduler": "^10.4",
-    "typo3/cms-seo": "^10.4",
-    "typo3/cms-setup": "^10.4",
-    "typo3/cms-sys-note": "^10.4",
-    "typo3/cms-tstemplate": "^10.4",
-    "typo3/cms-viewpage": "^10.4"
+    "pfadfinden/bdp_template": "^5.0.0",
+    "typo3-console/composer-auto-commands": "^v0.5.2",
+    "typo3/cms-about": "^11.5",
+    "typo3/cms-adminpanel": "^11.5",
+    "typo3/cms-backend": "^11.5",
+    "typo3/cms-belog": "^11.5",
+    "typo3/cms-beuser": "^11.5",
+    "typo3/cms-core": "^11.5",
+    "typo3/cms-dashboard": "^11.5",
+    "typo3/cms-extbase": "^11.5",
+    "typo3/cms-extensionmanager": "^11.5",
+    "typo3/cms-filelist": "^11.5",
+    "typo3/cms-filemetadata": "^11.5",
+    "typo3/cms-fluid": "^11.5",
+    "typo3/cms-fluid-styled-content": "^11.5",
+    "typo3/cms-form": "^11.5",
+    "typo3/cms-frontend": "^11.5",
+    "typo3/cms-impexp": "^11.5",
+    "typo3/cms-info": "^11.5",
+    "typo3/cms-install": "^11.5",
+    "typo3/cms-lowlevel": "^11.5",
+    "typo3/cms-opendocs": "^11.5",
+    "typo3/cms-recordlist": "^11.5",
+    "typo3/cms-recycler": "^11.5",
+    "typo3/cms-redirects": "^11.5",
+    "typo3/cms-reports": "^11.5",
+    "typo3/cms-rte-ckeditor": "^11.5",
+    "typo3/cms-scheduler": "^11.5",
+    "typo3/cms-seo": "^11.5",
+    "typo3/cms-setup": "^11.5",
+    "typo3/cms-sys-note": "^11.5",
+    "typo3/cms-tstemplate": "^11.5",
+    "typo3/cms-viewpage": "^11.5"
   },
   "scripts": {
     "typo3-cms-scripts": [
-      "typo3cms install:fixfolderstructure",
-      "typo3cms install:generatepackagestates"
+      "typo3cms install:fixfolderstructure"
     ],
     "post-autoload-dump": [
       "@typo3-cms-scripts"
+    ],
+    "post-install-cmd": [
+      "@staticfilecache"
     ],
     "post-update-cmd": [
       "@staticfilecache"
