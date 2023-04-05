@@ -26,12 +26,6 @@ Erstelle ein eigenes Composer Project für die neue Website. Ein Beispiel findes
     }
   },
   "minimum-stability": "stable",
-  "repositories": [
-    {
-      "type": "vcs",
-      "url": "https://github.com/pfadfinden/bdp_template.git"
-    }
-  ],
   "require": {
     "php": ">=7.4.1",
     "friendsoftypo3/tt-address": "^7.0",
